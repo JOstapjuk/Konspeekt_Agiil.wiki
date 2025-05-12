@@ -63,6 +63,9 @@ Iga sprint lõppeb demo ja kasutajalt tagasiside kogumisega.
 
 ---
 
+![image](https://github.com/user-attachments/assets/5f506cb9-392f-4e29-a351-e548cb6ad1a5)
+
+
 ## **Scrum vs Kanban**
 
 ### **Tabel võrdluseks**
@@ -139,6 +142,9 @@ Each sprint ends with a demo and user feedback collection.
   Sprint length may not align well with very fast-moving or reactive projects.
 
 ---
+
+![image](https://github.com/user-attachments/assets/915836cf-7151-4308-82b5-81911916388f)
+
 
 ## **Scrum vs Kanban**
 
