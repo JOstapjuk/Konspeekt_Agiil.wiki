@@ -41,7 +41,7 @@ Näiteks mobiilirakenduse arendamisel ei looda kohe kõiki funktsioone. Selle as
 
 ## **Skeem või joonis**
 
-![Lean skeem](https://upload.wikimedia.org/wikipedia/commons/1/1b/Lean_principles.png)
+![image](https://github.com/user-attachments/assets/1a9ac770-bb07-467f-8d7d-354382d2a341)
 
 ---
 
@@ -148,7 +148,7 @@ When developing a mobile app, the team starts with a minimal version focused on 
 
 ## **Diagram**
 
-![Lean Diagram](https://upload.wikimedia.org/wikipedia/commons/1/1b/Lean_principles.png)
+![image](https://github.com/user-attachments/assets/ddcbde11-dfb8-4d29-ac31-cae43f75429c)
 
 ---
 
