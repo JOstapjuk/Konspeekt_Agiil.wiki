@@ -35,7 +35,7 @@ Oletame, et arendatakse e-poodi. Funktsioonideks võivad olla “registreeru kas
 
 ## **Skeem või joonis**
 
-![FDD](https://agileforgrowth.com/wp-content/uploads/2019/01/FDD-Process.png)
+![image](https://github.com/user-attachments/assets/3342b764-a002-4fd4-8d78-bf67e42a3b7d)
 
 ---
 
@@ -132,7 +132,7 @@ In an online store project, features might be: “register user,” “search pr
 
 ## **Diagram**
 
-![FDD](https://agileforgrowth.com/wp-content/uploads/2019/01/FDD-Process.png)
+![image](https://github.com/user-attachments/assets/4ab449c1-76ae-4c67-9fd5-57be12c14a8d)
 
 ---
 
