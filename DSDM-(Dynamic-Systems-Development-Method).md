@@ -92,3 +92,98 @@ Näiteks, kui arendatakse äritarkvara, mille lõpptähtaeg on määratud, valit
 | **Riskide juhtimine**           | Kõrge läbipaistvus ja varajane probleemide avastamine | Hiline avastamine                                |
 | **Valmistoode**                 | Funktsionaalne igas tsüklis, lõplik versioon lõpuks   | Ainult lõpuks                                     |
 | **Paindlikkus**                 | Väga paindlik                                          | Väga piiratud                                    |
+
+### **DSDM (Dynamic Systems Development Method)**
+
+---
+
+## **Definition in Your Own Words**
+
+DSDM is an agile development framework focused on rapid and iterative software delivery, where active user involvement and continuous feedback play a key role. Its goal is to deliver business value as quickly as possible, while allowing flexibility and controlled changes throughout the development process.
+
+---
+
+## **Key Features**
+
+1. **Iterative and Incremental Approach**  
+   Work is divided into short cycles (iterations), with each delivering a working part of the product.
+
+2. **Active User Involvement**  
+   End users are an integral part of the development process with continuous feedback.
+
+3. **Business Value First**  
+   The most valuable features are developed early.
+
+4. **Continuous Feedback and Adaptation**  
+   Progress is regularly reviewed and adjustments are made as needed.
+
+5. **Fixed Schedule and Budget**  
+   DSDM assumes a fixed timeline and resources while allowing flexibility in the scope.
+
+---
+
+## **Example of DSDM**
+
+For example, when developing business software with a fixed deadline, the team selects the most critical features and delivers them in the first iterations. The system is then enhanced and refined based on user feedback in each cycle until the deadline.
+
+---
+
+## **Diagram**
+
+![image](https://github.com/user-attachments/assets/59eae3b4-6b61-4bcf-8020-5b1bb0048ad8)
+
+---
+
+## **Advantages**
+
+1. **Quick Delivery and Early Business Value**  
+   Initial results reach the user quickly.
+
+2. **Flexibility to Changes**  
+   Changes in requirements are expected and manageable.
+
+3. **User Satisfaction**  
+   Due to constant involvement and consideration of their feedback.
+
+---
+
+## **Disadvantages**
+
+1. **Requires Strong User Involvement**  
+   If users are not actively engaged, DSDM loses its effectiveness.
+
+2. **Disciplined Project Management Needed**  
+   Successful execution demands tight management and well-defined priorities.
+
+---
+
+## **Phases of DSDM**
+
+1. **Feasibility Study**  
+   Evaluate if the project is technically and commercially viable.
+
+2. **Business Study**  
+   Map out business processes and define high-level requirements.
+
+3. **Functional Model Iteration**  
+   Develop and improve a functional prototype with user feedback.
+
+4. **Design and Build Iteration**  
+   Build the solution in iterative cycles based on design.
+
+5. **Implementation**  
+   Deploy the final solution to end users.
+
+---
+
+## **Comparison: DSDM vs Waterfall**
+
+| **Criteria**                   | **DSDM**                                              | **Waterfall**                                     |
+|--------------------------------|--------------------------------------------------------|---------------------------------------------------|
+| **Approach**                   | Iterative, incremental, user-focused                   | Linear and sequential                              |
+| **Feedback Frequency**         | Very frequent, in each iteration                       | Only at the end of the project                     |
+| **User Involvement**           | Very high                                              | Minimal                                            |
+| **Best Fit Project Type**      | Evolving requirements, fast business needs             | Clear and fixed requirements                       |
+| **Risk Management**            | High transparency and early issue detection            | Late issue detection                               |
+| **Product Delivery**           | Functional product in every cycle, final version last  | Only final product at the end                      |
+| **Flexibility**                | Very flexible                                          | Very limited                                       |
